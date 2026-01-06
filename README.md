@@ -1,5 +1,5 @@
 # Unknown-Arch---reverse-CTF
-# Unknown Arch - picoCTF
+
 
 ## Challenge Info
 - **Category:** Reverse Engineering
