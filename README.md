@@ -4,7 +4,7 @@
 ## Challenge Info
 - **Category:** Reverse Engineering
 - **Difficulty:** Hard
-- **Points:** [указать баллы]
+- **Points:** 500
 
 ## Description
 > Our agents intercepted this strange authentication module from a hacker group's closed network. It appears they've stopped trusting standard processors and written their own custom architecture.
